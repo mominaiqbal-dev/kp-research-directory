@@ -1,0 +1,92 @@
+export const researchers = [
+  {
+    id: 1,
+    name: 'Momina Iqbal',
+    title: 'Web Developer',
+    department: 'Web Development',
+    university: 'Code for Pakistan',
+    email: 'mominaiqbal421@gmail.com',
+    phone: '+92 300 1234567',
+    bio: "I'm a full‑stack web developer.",
+    image: '/profile.jpeg',
+    researchInterests: ['Full‑Stack Development', 'React', 'Node.js', 'Tailwind CSS', 'APIs'],
+    education: [
+      { degree: 'B.S. in Computer Science', institution: '—', year: 2022 },
+    ],
+    publications: [
+      { id: 1, title: 'Modern Web Stacks for Public Good', authors: 'Iqbal, M.', journal: 'CFP Tech Notes', year: 2024, doi: '10.0000/cfp.2024.0001' },
+    ],
+  },
+  {
+    id: 2,
+    name: 'Dr. Hamza Ali',
+    title: 'Senior Researcher',
+    department: 'Biotechnology',
+    university: 'KUST',
+    email: 'hamza.ali@example.edu.pk',
+    phone: '+92 333 1112233',
+    bio: 'Focus on genetic engineering and lab automation.',
+    image: 'https://randomuser.me/api/portraits/men/3.jpg',
+    researchInterests: ['Genetic Engineering', 'CRISPR', 'Bioinformatics'],
+    education: [
+      { degree: 'Ph.D. in Biotechnology', institution: 'NUST', year: 2019 },
+    ],
+    publications: [
+      { id: 1, title: 'CRISPR Tooling in Local Labs', authors: 'Ali, H.', journal: 'Pak Bio Journal', year: 2023, doi: '10.0000/pbj.2023.045' },
+    ],
+  },
+  {
+    id: 3,
+    name: 'Dr. Ayesha Rahman',
+    title: 'Assistant Professor',
+    department: 'Environmental Science',
+    university: 'University of Peshawar',
+    email: 'ayesha.rahman@example.edu.pk',
+    phone: '+92 345 2223344',
+    bio: 'Climate change adaptation and sustainability.',
+    image: 'https://randomuser.me/api/portraits/women/12.jpg',
+    researchInterests: ['Climate Change', 'Sustainability', 'Policy'],
+    education: [
+      { degree: 'Ph.D. in Environmental Science', institution: 'Aga Khan University', year: 2020 },
+    ],
+    publications: [
+      { id: 1, title: 'Urban Heat Islands in KP', authors: 'Rahman, A.', journal: 'Env Reports', year: 2022, doi: '10.0000/env.2022.010' },
+    ],
+  },
+  {
+    id: 4,
+    name: 'Dr. Bilal Shah',
+    title: 'Associate Professor',
+    department: 'Computer Science',
+    university: 'UET Peshawar',
+    email: 'bilal.shah@example.edu.pk',
+    phone: '+92 301 5556677',
+    bio: 'Data science, ML systems and large-scale analytics.',
+    image: 'https://randomuser.me/api/portraits/men/15.jpg',
+    researchInterests: ['Data Science', 'Machine Learning', 'Big Data'],
+    education: [
+      { degree: 'Ph.D. in Computer Science', institution: 'FAST-NUCES', year: 2018 },
+    ],
+    publications: [
+      { id: 1, title: 'Scalable ML Pipelines', authors: 'Shah, B.', journal: 'Comp Systems', year: 2021, doi: '10.0000/cs.2021.100' },
+    ],
+  },
+  {
+    id: 5,
+    name: 'Dr. Hira Yousaf',
+    title: 'Research Fellow',
+    department: 'Public Health',
+    university: 'KMU',
+    email: 'hira.yousaf@example.edu.pk',
+    phone: '+92 302 8889900',
+    bio: 'Epidemiology and community health interventions.',
+    image: 'https://randomuser.me/api/portraits/women/44.jpg',
+    researchInterests: ['Epidemiology', 'Public Health', 'Field Studies'],
+    education: [
+      { degree: 'M.Phil in Public Health', institution: 'KMU', year: 2017 },
+    ],
+    publications: [
+      { id: 1, title: 'Community Health Survey Methods', authors: 'Yousaf, H.', journal: 'PH Review', year: 2020, doi: '10.0000/phr.2020.005' },
+    ],
+  },
+]

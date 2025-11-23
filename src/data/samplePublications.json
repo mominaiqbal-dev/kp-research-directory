@@ -1,0 +1,38 @@
+[
+  {
+    "id": "pub1",
+    "title": "Artificial Intelligence in Healthcare: A Comprehensive Review",
+    "abstract": "This paper presents a comprehensive review of artificial intelligence applications in healthcare, focusing on diagnostic accuracy, treatment optimization, and patient care improvement.",
+    "keywords": ["AI", "Healthcare", "Machine Learning", "Medical Diagnosis"],
+    "doi": "10.1234/ai-healthcare-2024",
+    "year": 2024,
+    "authors": ["Dr. Ahmed Khan", "Dr. Sarah Ali"],
+    "pdfUrl": "https://example.com/papers/ai-healthcare.pdf",
+    "researcherId": "1",
+    "citations": 45
+  },
+  {
+    "id": "pub2",
+    "title": "Blockchain Technology for Secure Data Management",
+    "abstract": "An in-depth analysis of blockchain technology applications in secure data management systems across various industries.",
+    "keywords": ["Blockchain", "Security", "Data Management", "Cryptography"],
+    "doi": "10.1234/blockchain-2024",
+    "year": 2024,
+    "authors": ["Dr. Fatima Shah"],
+    "pdfUrl": "https://example.com/papers/blockchain.pdf",
+    "researcherId": "2",
+    "citations": 32
+  },
+  {
+    "id": "pub3",
+    "title": "Climate Change Impact on Agricultural Productivity in KP",
+    "abstract": "This study examines the effects of climate change on agricultural productivity in Khyber Pakhtunkhwa region over the past decade.",
+    "keywords": ["Climate Change", "Agriculture", "KP", "Environmental Science"],
+    "doi": "10.1234/climate-agri-2023",
+    "year": 2023,
+    "authors": ["Prof. Imran Yousaf", "Dr. Nadia Rehman"],
+    "pdfUrl": "https://example.com/papers/climate-agriculture.pdf",
+    "researcherId": "3",
+    "citations": 28
+  }
+]

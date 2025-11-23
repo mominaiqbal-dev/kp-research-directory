@@ -1,0 +1,32 @@
+[
+  {
+    "id": "msg1",
+    "from": "Dr. Ahmed Khan",
+    "fromId": "1",
+    "to": "Dr. Fatima Shah",
+    "toId": "2",
+    "message": "Hi Fatima, I'd like to collaborate on the AI healthcare project. Are you interested?",
+    "timestamp": "2024-10-10T10:30:00Z",
+    "read": true
+  },
+  {
+    "id": "msg2",
+    "from": "Dr. Fatima Shah",
+    "fromId": "2",
+    "to": "Dr. Ahmed Khan",
+    "toId": "1",
+    "message": "Absolutely! I'd love to contribute. Let's schedule a meeting.",
+    "timestamp": "2024-10-10T11:15:00Z",
+    "read": true
+  },
+  {
+    "id": "msg3",
+    "from": "Prof. Imran Yousaf",
+    "fromId": "3",
+    "to": "Dr. Ahmed Khan",
+    "toId": "1",
+    "message": "Your recent paper on AI was excellent. Would you be interested in co-authoring?",
+    "timestamp": "2024-10-11T09:00:00Z",
+    "read": false
+  }
+]
